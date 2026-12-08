@@ -29,7 +29,7 @@ export default function ImpressumPage() {
             <div className="max-w-3xl mx-auto">
               <Card className="dark:bg-gray-800 dark:border-gray-700">
                 <CardContent className="p-8 prose dark:prose-invert max-w-none">
-                  <h2 className="text-2xl font-bold mb-6">Angaben gemäß § 5 TMG</h2>
+                  <h2 className="text-2xl font-bold mb-6">Angaben gemäß § 5 DDG</h2>
 
                   <div className="mb-8">
                     <h3 className="text-xl font-semibold mb-3">Firmenname und Anschrift</h3>
@@ -86,15 +86,6 @@ export default function ImpressumPage() {
                     </p>
                   </div>
 
-                  <div className="mb-8">
-                    <h3 className="text-xl font-semibold mb-3">Streitschlichtung</h3>
-                    <p className="text-gray-700 dark:text-gray-300">
-                      Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:
-                      <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener noreferrer" className="text-orange-600 hover:underline ml-1">
-                        https://ec.europa.eu/consumers/odr
-                      </a>
-                    </p>
-                  </div>
                 </CardContent>
               </Card>
 
