@@ -55,7 +55,7 @@ export default function ImpressumPage() {
                   </div>
 
                   <div className="mb-8">
-                    <h3 className="text-xl font-semibold mb-3">Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV</h3>
+                    <h3 className="text-xl font-semibold mb-3">Verantwortlich für den Inhalt</h3>
                     <p className="text-gray-700 dark:text-gray-300">
                       Auto Ankauf Franken<br />
                       Nürnberg, Deutschland
